@@ -103,7 +103,7 @@
     }).then(function () {
       form.hidden = true; $("form-head").hidden = true; $("thanks").hidden = false;
       var a = form.attending.value;
-      set("thanks-msg", a === "yes" ? "We can\u2019t wait to see you. Tickets must be purchased ahead of time to hold your spot, and all tickets must be purchased by January 5, 2027. Use the Purchase tickets button at the top of the page."
+      set("thanks-msg", a === "yes" ? "We can\u2019t wait to see you. This event is adults only. Tickets must be purchased ahead of time to hold your spot, and all tickets must be purchased by January 5, 2027. Tickets are non-refundable. Use the Purchase tickets button at the top of the page."
         : a === "maybe" ? "Thanks \u2014 we\u2019ll keep you posted and hope you can make it."
         : "Sorry you can\u2019t make it \u2014 we\u2019ll still send updates and photos.");
       window.scrollTo({ top: $("thanks").offsetTop - 20, behavior: "smooth" });
