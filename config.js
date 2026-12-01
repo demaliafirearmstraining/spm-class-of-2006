@@ -26,7 +26,7 @@ window.REUNION = {
 
   // Pay-ahead link. Leave "" until the committee picks a payment method;
   // when set, the page shows a "Pay ahead" button that opens this URL.
-  paymentUrl: "",
+  paymentUrl: "https://www.tickettailor.com/events/spmclassof2006reunioncommittee/2562177",
   paymentLabel: "Pay ahead",
 
   // --- Backend (public values; safe to be visible) ---

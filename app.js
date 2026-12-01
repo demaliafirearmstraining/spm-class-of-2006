@@ -103,7 +103,7 @@
     }).then(function () {
       form.hidden = true; $("form-head").hidden = true; $("thanks").hidden = false;
       var a = form.attending.value;
-      set("thanks-msg", a === "yes" ? "We can\u2019t wait to see you. We\u2019ll email you with updates, including how to pay ahead once that\u2019s set."
+      set("thanks-msg", a === "yes" ? "We can\u2019t wait to see you. You can buy your ticket now with Pay ahead at the top of the page."
         : a === "maybe" ? "Thanks \u2014 we\u2019ll keep you posted and hope you can make it."
         : "Sorry you can\u2019t make it \u2014 we\u2019ll still send updates and photos.");
       window.scrollTo({ top: $("thanks").offsetTop - 20, behavior: "smooth" });
