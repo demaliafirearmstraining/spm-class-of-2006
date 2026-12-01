@@ -47,7 +47,7 @@
     if (allDay) { startV = d0; endV = addDay(C.dateISO); }
     else { startV = d0 + "T" + tt(C.startTime); endV = d0 + "T" + tt(C.endTime || C.startTime); }
     var title = C.school + " " + C.title;
-    var notes = "Class of " + C.classYear + " reunion." + (C.time ? " Time: " + C.time + "." : " Time TBA.") + (C.venue ? "" : " Venue TBA.") + " RSVP and updates: " + location.origin + location.pathname.replace(/[^\/]*$/, "");
+    var notes = "Class of " + C.classYear + " Reunion." + (C.time ? " Time: " + C.time + "." : " Time TBA.") + (C.venue ? "" : " Venue TBA.") + " RSVP and updates: " + location.origin + location.pathname.replace(/[^\/]*$/, "");
     var where = C.venue || "";
     var g = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(title) +
       "&dates=" + startV + "/" + endV + "&details=" + encodeURIComponent(notes) + (where ? "&location=" + encodeURIComponent(where) : "") +
@@ -103,7 +103,7 @@
     }).then(function () {
       form.hidden = true; $("form-head").hidden = true; $("thanks").hidden = false;
       var a = form.attending.value;
-      set("thanks-msg", a === "yes" ? "We can\u2019t wait to see you. Tickets must be purchased ahead of time to hold your spot, and all tickets must be purchased by January 5, 2027. Use Purchase tickets at the top of the page."
+      set("thanks-msg", a === "yes" ? "We can\u2019t wait to see you. Tickets must be purchased ahead of time to hold your spot, and all tickets must be purchased by January 5, 2027. Use the Purchase tickets button at the top of the page."
         : a === "maybe" ? "Thanks \u2014 we\u2019ll keep you posted and hope you can make it."
         : "Sorry you can\u2019t make it \u2014 we\u2019ll still send updates and photos.");
       window.scrollTo({ top: $("thanks").offsetTop - 20, behavior: "smooth" });
