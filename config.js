@@ -15,14 +15,19 @@ window.REUNION = {
   dateISO: "2027-01-30",
   // Optional 24h start/end for the calendar event, e.g. "18:00" / "23:00".
   // Leave "" to keep it an all-day event with a "time TBA" note.
-  startTime: "",
-  endTime: "",
+  startTime: "18:00",
+  endTime: "21:00",
   // e.g. "6:00 PM – 11:00 PM"
-  time: "",
+  time: "6:00 PM \u2013 9:00 PM",
   // e.g. "The Beechwood Hotel, Worcester, MA"
-  venue: "",
+  venue: "Bay State Brewery, 112 Harding Street, Worcester, MA",
   // Optional: a contact line, e.g. "Questions? Email spm2006reunion@example.com"
   contact: "",
+
+  // Pay-ahead link. Leave "" until the committee picks a payment method;
+  // when set, the page shows a "Pay ahead" button that opens this URL.
+  paymentUrl: "",
+  paymentLabel: "Pay ahead",
 
   // --- Backend (public values; safe to be visible) ---
   supabaseUrl: "https://kufnallcrzeoujigiaai.supabase.co",

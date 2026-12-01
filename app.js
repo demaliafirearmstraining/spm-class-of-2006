@@ -25,6 +25,17 @@
   fact("f-venue", C.venue, "Venue coming soon");
   if (C.contact && $("contact")) set("contact", C.contact);
 
+  var pay = $("pay-btn");
+  if (pay) {
+    if (C.paymentUrl) {
+      pay.href = C.paymentUrl;
+      pay.textContent = C.paymentLabel || "Pay ahead";
+      pay.hidden = false;
+    } else {
+      pay.hidden = true;
+    }
+  }
+
 
   // ---- Add to calendar (needs C.dateISO) ----
   if (C.dateISO && $("cal")) {
@@ -92,7 +103,7 @@
     }).then(function () {
       form.hidden = true; $("form-head").hidden = true; $("thanks").hidden = false;
       var a = form.attending.value;
-      set("thanks-msg", a === "yes" ? "We can\u2019t wait to see you. We\u2019ll email you as soon as the date and venue are set."
+      set("thanks-msg", a === "yes" ? "We can\u2019t wait to see you. We\u2019ll email you with updates, including how to pay ahead once that\u2019s set."
         : a === "maybe" ? "Thanks \u2014 we\u2019ll keep you posted and hope you can make it."
         : "Sorry you can\u2019t make it \u2014 we\u2019ll still send updates and photos.");
       window.scrollTo({ top: $("thanks").offsetTop - 20, behavior: "smooth" });
