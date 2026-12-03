@@ -234,6 +234,20 @@ input[type=file]{padding:10px;background:var(--lav);border-style:dashed}
 .pb{display:flex;gap:6px;margin-top:8px}
 .pb button{padding:6px 12px;font-size:.78rem}
 footer.mini{background:var(--purple-dd);padding:18px;text-align:center;font-size:.75rem}
+
+/* The Netlify free-tier badge (iframe#nl-badge-frame, 192x64, position:fixed
+   in the bottom-right) cannot be hidden on the free plan. Leave empty space
+   so it sits over padding instead of the Purchase tickets button or footer. */
+@media (max-width:899px){
+  .hero-in{padding:20px 20px 96px}
+  .crest{width:88px;height:88px;margin-bottom:8px}
+  .year{margin-top:.55em}
+  .tagline{margin-top:.65em}
+  .hero-date{margin:1em 0 .1em}
+  .countdown{margin:10px auto 4px}
+  .cta{margin-top:14px}
+  footer.mini{padding-bottom:80px}
+}
 footer.mini a{color:#A99FCB;text-decoration:none}
 footer.mini a:hover{color:#fff;text-decoration:underline}
 .credits-page{max-width:46rem;margin:0 auto;padding:28px 18px 60px}
